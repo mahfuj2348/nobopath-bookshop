@@ -1,0 +1,1 @@
+import { StoreFooter,StoreHeader } from "./components/StoreChrome";export default function NotFound(){return <><StoreHeader/><main className="not-found"><span>৪০৪</span><h1>পাতাটি খুঁজে পাওয়া যায়নি</h1><p>ঠিকানাটি ভুল হতে পারে অথবা পাতাটি সরিয়ে নেওয়া হয়েছে।</p><a href="/">হোমে ফিরুন</a></main><StoreFooter/></>}

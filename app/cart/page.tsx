@@ -1,0 +1,1 @@
+import { StoreFooter, StoreHeader } from "../components/StoreChrome";import CartClient from "./CartClient";export const metadata={title:"শপিং কার্ট"};export default function CartPage(){return <><StoreHeader/><main><CartClient/></main><StoreFooter/></>}
